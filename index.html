@@ -1,136 +1,61 @@
-
-<!DOCTYPE html>
-<!-- Adapted from the W3Schools Link Tree website tutorial -->
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Yousef Alsalem</title>
-  <link rel="stylesheet" href="css/style.css?v=20261120">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;display=swap">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Writing, audio, and video projects by Yousef Alsalem.">
+  <title>Yousef Alsalem | Writing and Digital Media</title>
+  <style>
+    :root { color-scheme: dark; background: #171327; color: #f7f4ff; font: 100%/1.6 system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: radial-gradient(ellipse at top, #352859, transparent 42rem); }
+    main, footer { width: min(100% - 2rem, 44rem); margin-inline: auto; }
+    header { padding-block: clamp(2rem, 7vw, 4.5rem) 2rem; }
+    header img { display: block; width: 5rem; height: 5rem; border-radius: 50%; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { margin-top: .75rem; font-size: clamp(2rem, 7vw, 3.5rem); line-height: 1.1; }
+    h2 { font-size: 1.5rem; margin-bottom: .65rem; }
+    h3 { font-size: 1.2rem; line-height: 1.35; }
+    p { margin-top: .6rem; color: #e5dff3; }
+    section { margin-bottom: 2rem; }
+    article { margin-bottom: .7rem; padding: 1rem 1.15rem; background: #25203a; border: 1px solid #625584; border-radius: .9rem; }
+    a { display: inline-block; margin-top: .6rem; color: #d8cbff; font-weight: 650; text-underline-offset: .2em; }
+    a:hover { color: #fff; }
+    a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: .1rem; }
+    footer { padding-block: 0 2rem; color: #c5badc; font-size: .9rem; }
+  </style>
 </head>
-
-<body class="main-text-color">
-
-  <div class="container">
-
-    <div class="image-container">
-      <img src="images/ya-monogram.webp" width="150" height="150"
-           alt="Gold YA initials above a mountain outline on a violet background">
-    </div>
-
-    <div class="intro">
-      I'm <span class="name"><strong>Yousef Alsalem</strong></span>,
-      a Computer Science student at Virginia Tech. I'm interested
-      in technology, gaming, and exploring how digital platforms
-      bring people together.
-    </div>
-
-    <div class="section-header">
-      <h1>My work</h1>
-    </div>
-
-    <div class="links-container">
-
-      <!-- Blog Post -->
-      <div class="button toggle">Blog post</div>
-      <div class="slidedown">
-        <div class="description">
-          <h2>Discord and Slack Are More Alike Than You Think</h2>
-          <p>
-            Discord and Slack might seem like completely different
-            platforms, but they have more in common than you'd expect.
-            Both bring people together through online communities,
-            collaboration, and communication. In this blog post,
-            I explore the similarities between these platforms
-            and how people use them in everyday life.
-          </p>
-          <a href="https://medium.com/@yoj99/discord-and-slack-are-more-alike-than-their-reputations-suggest-1f174dbb454f"
-             class="external-link" target="_blank" rel="noopener noreferrer">
-            Read
-          </a>
-        </div>
-      </div>
-
-      <!-- Video Project -->
-      <div class="button toggle">Video</div>
-      <div class="slidedown">
-        <div class="description">
-          <h2>Exploring Digital Media</h2>
-          <p>
-            How does digital media influence the way we communicate
-            and interact with one another? This upcoming video
-            project will explore the role of digital technology
-            in our everyday experiences and how online content
-            connects people.
-          </p>
-          <a href="https://www.youtube.com/"
-             class="external-link" target="_blank" rel="noopener noreferrer">
-            Watch
-          </a>
-        </div>
-      </div>
-
-      <!-- Podcast Project -->
-      <div class="button toggle">Podcast</div>
-      <div class="slidedown">
-        <div class="description">
-          <h2>Finding Quality Time: Different Lives at Virginia Tech</h2>
-          <p>
-            What does quality time look like for college students?
-            In our group podcast, we explore how Virginia Tech
-            students balance classes, jobs, athletics, and social
-            lives. Although we attend the same university, our
-            daily experiences can be completely different.
-            We discuss the challenges of managing our schedules
-            and making time for the things that matter most.
-          </p>
-          <a href="https://soundcloud.com/"
-             class="external-link" target="_blank" rel="noopener noreferrer">
-            Listen
-          </a>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- About Me -->
-    <div class="section-header">
-      <h1>About me</h1>
-    </div>
-
-    <div class="intro">
-      I'm currently studying Computer Science at Virginia Tech.
-      Outside of academics, I enjoy video games, technology,
-      and participating in gaming communities. I'm especially
-      interested in how technology helps people communicate,
-      collaborate, and build connections.
-    </div>
-
-    <div class="links-container">
-      <a href="https://github.com/yoj99tk"
-         class="button" target="_blank" rel="noopener noreferrer">
-        My GitHub
-      </a>
-    </div>
-
-  </div>
-
-  <!-- Footer -->
-  <div class="footer">
-    <p>
-      &copy; Yousef Alsalem, 2026.
-      Based on a design by
-      <a href="https://www.w3schools.com/howto/howto_website_create_linktree.asp"
-         target="_blank" rel="noopener noreferrer">w3schools</a>.
-    </p>
-  </div>
-
-  <script type="text/javascript" src="js/slider.js"></script>
-
+<body>
+  <main>
+    <header>
+      <img src="data:image/png;base64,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" alt="Profile monogram with the initials YA inside a lavender circle" width="144" height="144">
+      <h1>Yousef Alsalem</h1>
+      <p>Virginia Tech computer science student interested in gaming communities and how people connect online.</p>
+    </header>
+    <section aria-labelledby="work">
+      <h2 id="work">My work</h2>
+      <article>
+        <h3>Discord and Slack Are More Alike Than Their Reputations Suggest</h3>
+        <p>What happens when a Discord user joins a class Slack workspace? This essay looks at the familiar habits beneath the two platforms’ very different reputations.</p>
+        <a href="https://medium.com/@yoj99/discord-and-slack-are-more-alike-than-their-reputations-suggest-1f174dbb454f">Read the article on Medium</a>
+      </article>
+      <article>
+        <h3>A Day in the Life of Five Virginia Tech Students</h3>
+        <p>Between classes, jobs, athletics, and friends, what counts as quality time? In this group podcast, five Virginia Tech students compare how they make room for what matters.</p>
+        <a href="https://soundcloud.com/sophia-trahan-792461742/a-day-in-the-life-of-five">Listen to the podcast on SoundCloud</a>
+      </article>
+      <article>
+        <h3>Discord to Slack in One Minute</h3>
+        <p>Joining a class Slack workspace for the first time? This short animated guide shows how to use channels, threads, and mentions by starting with what you already know from Discord.</p>
+        <a href="discord-to-slack.mp4">Watch the one-minute video (MP4)</a>
+      </article>
+    </section>
+    <section aria-labelledby="about">
+      <h2 id="about">About me</h2>
+      <p>I study computer science at Virginia Tech. Outside class, I enjoy video games and spending time in gaming communities. I’m interested in how the tools we use shape the way we talk, collaborate, and build connections.</p>
+      <a href="https://github.com/yoj99tk">Visit my GitHub profile</a>
+    </section>
+  </main>
+  <footer>© Yousef Alsalem, 2026</footer>
 </body>
 </html>
